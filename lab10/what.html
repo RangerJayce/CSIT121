@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>Lab10: What is WebAssembly?</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <h1 class = pageTitle>What is webAssembly?</h1>
+
+    <h2 class = "sectionHead">WebAssembly</h2>
+    <p>
+
+        WebAssembly, also known as wasm, is a stack-based virtual machine. It us run using raw binary, coded in JavaScript, and follows strict guidelines to allow for deploying code directly on the web. It is designed to have “near-native speeds”, have compact code, be portable, and be safe.
+
+    </p>
+
+    <h3 class = "sectionHead">webAssembly API</h3>
+    
+    <p>
+
+        Web API is a set of rules that allows webassembly to run smoothly and quickly. 
+
+    </p>
+
+    <ol>
+        
+        <li>Streaming Compilation: Uses tools that allow the browser to compile the code while downloading. Most languages go through a process of downloading, compiling, translating, then starting. WebAssembly allows all of these steps to happen at the same time, leading to a stark increase in startup speed. The most used commands for this are: compileStreaming and instantiateStreaming.</li>
+        <li>Serialization: An aspect of WebAssembly that allows compiled code to be shared with another tab or worker within the same session. This allows for only one instance of compiling. The code is saved and then allowed to be shared using background workers. The most used commands for this are: [Serializable], AgentCluster, and DataCloneError</li>
+        <li>3.	Developer-Facing Display Conventions: This takes the raw binary that WebAssembly reads and works with and turns it into readable text like JavaScript. This is primarily used to send out readable error messages and stack traces. </li>
+    
+    </ol>
+
+    <h4 class = "sectionHead">webAssembly Implimentation</h4>
+
+    <p>
+
+        JavaScript is used to implement this into the web browser, while the API and core are guidelines and rules to help web assembly run better. The web assembly core specification defines a foundational instruction set architecture- also called Virtual ISA- For WASM. The ISA defines structure and formats, validation, and execution semantics. The goals of WASM is to be fast and portable, safe, and compact. 
+
+    </p>
+
+</body>

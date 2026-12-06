@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>Lab10: How is WebAssembly used?</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <h1 class = "pageTitle">How is WebAssembly used?</h1>
+
+    <h2 class = "sectionHead">Five major steps to WebAssembly</h2>
+
+    <ul>
+
+        <li>Installing the Emscripten core and the required toolchain</li>
+        <li>Actually create the code</li>
+        <li>Compile the code in WebAssembly</li>
+        <li>Convert Compiled code in HTML</li>
+        <li>Save code and impliment it to the webpage</li>
+
+    </ul>
+
+    <h3 class = "sectionHead">How is API used in WebAssembly?</h3>
+
+    <p>It is intended to work alongside JavaScript. Instead of being a language itself, it uses DOM to supplement other languages; compiling, loading, running, and communicating code. It is designed to be open and debuggable using text formats, which are translated using API. </p>
+
+    <h4 class = "sectionHead">How is JavaScript used in WebAssembly?</h4>
+
+    <p>The code snippet below (see examples) is an example of WebAssembly using JavaScript to print the words “hello, world!”. The fetch() requests the file demo.wasm and arrayBuffer() translated that into binary bytes so the DOM and understand it. Then, the binary are validated, complied, connected into the importObj function. Once resolved, the compiled module is handed to a live instance. This triggers a function call, which internally called import2() which logs the text to the console. </p>
+
+    <h5 class = "sectionHeac">Examples</h5>
+
+    <p>Code snippet: </p>
+    <p>var importObj = {js: {
+        <br><br>
+    import1: () => console.log("hello,"),
+    <br><br>
+    import2: () => console.log("world!")
+    <br><br>
+}};
+<br><br>
+fetch('demo.wasm').then(response =>
+<br><br>
+    response.arrayBuffer()
+    <br><br>
+).then(buffer =>
+<br><br>
+    WebAssembly.instantiate(buffer, importObj)
+    <br><br>
+).then(({module, instance}) =>
+<br><br>
+    instance.exports.f()
+    <br><br>
+);
+</p>
+
+    <p>Websites made with WebAssembly: </p>
+
+    <ol>
+
+        <li><a class="link" href="https://mabar69win.org/">Seed-RS</a></li>
+        <li><a class="link" href="https://pest.rs/?utm_source=the+new+stack&utm_medium=referral&utm_content=inline-mention&utm_campaign=tns+platform">Pest Parser</a></li>
+        <li><a class="link" href="https://sandspiel.club/?utm_source=the+new+stack&utm_medium=referral&utm_content=inline-mention&utm_campaign=tns+platform">Sandspiel</a></li>
+        <li><a class="link" href="https://apps.karthikkaranth.me/spherro/?utm_source=the+new+stack&utm_medium=referral&utm_content=inline-mention&utm_campaign=tns+platform">Spherro</a></li>
+        <li><a class="link" href="https://lukaslueg.github.io/macro_railroad_wasm_demo/?utm_source=the+new+stack&utm_medium=referral&utm_content=inline-mention&utm_campaign=tns+platform">Macro Railroad</a></li>
+        <li><a class="link" href="https://ww17.mtgoncurve.com/?utm_source=the+new+stack&utm_medium=referral&utm_content=inline-mention&utm_campaign=tns+platform">MTG On Curve</a></li>
+        <li><a class="link" href="https://explorer.adex.network/?utm_source=the+new+stack&utm_medium=referral&utm_content=inline-mention&utm_campaign=tns+platform">Adex Explorer</a></li>
+
+    </ol>
+
+</body>
