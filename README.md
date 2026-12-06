@@ -19,6 +19,7 @@
 <li> <a href="https://rangerjayce.github.io/CSIT121/lab07/tierlist.html">Lab07</a></li>
 <li> <a href="https://rangerjayce.github.io/CSIT121/lab08/lab4.html">Lab08</a></li>
 <li> <a href="https://rangerjayce.github.io/CSIT121/lab09/index.html">Lab09</a></li>
+<li> <a href="https://rangerjayce.github.io/CSIT121/lab10/home.html">Lab10</a></li>
 
 
 
