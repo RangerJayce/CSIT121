@@ -26,4 +26,4 @@
 </ol>
 
 <h2>Final Project: Portfolio</h2>
-<a href= "https://rangerjayce.github.io/CSIT121/final%20project/home.html">
+<a href= "https://rangerjayce.github.io/CSIT121/final%20project/home.html">Final Project</a>
