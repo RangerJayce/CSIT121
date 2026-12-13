@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Project: Home</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header>
+  <div id="myNav" class="overlay">
+<button class="closebtn" onclick="closeNav()">X</button>
+<div class="navLinks">
+<a class="current" href="home.html">Home</a>
+        <a href="labs.html">Labs</a>
+        <a href="learned.html">What I learned</a>
+        <a href="reflection.html">Reflection</a>
+    </div>
+
+</div>
+
+<button id="button" onclick="openNav()" aria-controls="myNav" aria-expanded="false">Menu</button>
+
+
+<script>
+
+function openNav() {
+document.getElementById("myNav").style.height = "10%";
+  document.getElementById("myNav").classList.add("open");
+  document.getElementById("button").setAttribute("aria-expanded", "true");
+}
+
+function closeNav() {
+  document.getElementById("myNav").style.height = "0";
+  document.getElementById("myNav").classList.remove("open");
+  document.getElementById("button").setAttribute("aria-expanded", "false");
+}
+
+</script>
+</header>
+<main>
+<h1>Home</h1>
+<h2>Jayce Botsford Portfolio</h2>
+
+<hr class = "divider">
+
+<h2>What can you expect?</h2>
+<p>This webcite will show everything I have accomplished this semester in CSIT 121. There will be a page for my labs, a summary of what I learned this semester, and a brief reflection on this final project. I am aiming for a cohesive, well working website with proper UI, easy navigation, and pleasing visuals.</p>
+
+
+<hr class = "divider">
+
+<h2>Themes of My Webites</h2>
+
+<p>While there are a few different themes throughout my labs, the most prevailing one is hockey. I am a massive hockey fan, and my projects range from ranking teams to showing off pictures I've taken at games.</p>
+
+<h2>What does that mean for my portfolio and it's design?</h2>
+<p>I am choosing to lean into this theme for decorating my website. The prevailing colors (varying shades of blue, black, and red) are the main colors of my favorite team: The Washington Capitals.</p>
+
+
+</main>
+</body>
+</html>

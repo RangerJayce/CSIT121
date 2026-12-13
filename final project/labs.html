@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Project: Labs</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header>
+  <div id="myNav" class="overlay">
+<button class="closebtn" onclick="closeNav()">X</button>
+<div class="navLinks">
+<a href="home.html">Home</a>
+        <a class="current" href="labs.html">Labs</a>
+        <a href="learned.html">What I learned</a>
+        <a href="reflection.html">Reflection</a>
+    </div>
+
+</div>
+
+<button id="button" onclick="openNav()" aria-controls="myNav" aria-expanded="false">Menu</button>
+
+
+<script>
+
+function openNav() {
+document.getElementById("myNav").style.height = "10%";
+  document.getElementById("myNav").classList.add("open");
+  document.getElementById("button").setAttribute("aria-expanded", "true");
+}
+
+function closeNav() {
+  document.getElementById("myNav").style.height = "0";
+  document.getElementById("myNav").classList.remove("open");
+  document.getElementById("button").setAttribute("aria-expanded", "false");
+}
+
+</script>
+</header>
+<main>
+<h1>Labs</h1>
+
+
+<div class="labLayout">
+
+    <div class="labLinks">
+<ol>
+
+  <li><a href = "Labs/Lab01/aboutme.html">Lab 1: About me</a></li>
+  <li><a href = "Labs/Lab02/index.html">Lab 2: Web Standards Reflection</a></li>
+  <li><a href = "Labs/lab03/index.html">Lab 3: Introduction to CSS</a></li>
+  <li><a href = "Labs/lab04/lab4.html">Lab 4: Image Practicing</a></li>
+  <li><a href = "Labs/lab05/eval.html">Lab 5: Website Accessability Evalutation</a></li>
+  <li><a href = "Labs/lab06/index.html">Lab 6: In-Website links</a></li>
+  <li><a href = "Labs/lab07/tierlist.html">Lab 7: Tier List</a></li>
+  <li><a href = "Labs/lab08/lab4.html">Lab 8: Sidebar menu</a></li>
+  <li><a href = "Labs/lab09/index.html">Lab 9: Employee Data Button</a></li>
+  <li><a href = "Labs/lab10/home.html">Lab 10: WebAssembly Presentation</a></li>
+</ol> 
+</div>
+
+<img src="images/caps1.png" alt="The washington capitals logo: the words Washington Capitals in blue with the T bent as a hockey stick and three red stars above the words" class="labImage">
+
+</div>
+
+
+
+
+</main>
+</body>
+</html>

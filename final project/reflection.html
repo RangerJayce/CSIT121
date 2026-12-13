@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Project: Reflection</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header>
+  <div id="myNav" class="overlay">
+<button class="closebtn" onclick="closeNav()">X</button>
+<div class="navLinks">
+<a href="home.html">Home</a>
+        <a href="labs.html">Labs</a>
+        <a href="learned.html">What I learned</a>
+        <a class="current" href="reflection.html">Reflection</a>
+    </div>
+
+</div>
+
+<button id="button" onclick="openNav()" aria-controls="myNav" aria-expanded="false">Menu</button>
+
+
+<script>
+
+function openNav() {
+document.getElementById("myNav").style.height = "10%";
+  document.getElementById("myNav").classList.add("open");
+  document.getElementById("button").setAttribute("aria-expanded", "true");
+}
+
+function closeNav() {
+  document.getElementById("myNav").style.height = "0";
+  document.getElementById("myNav").classList.remove("open");
+  document.getElementById("button").setAttribute("aria-expanded", "false");
+}
+
+</script>
+</header>
+
+<main>
+
+  <h1>Final Project Reflection</h1>
+<p>This was my favorite project so far. I loved how we got to use everything we learned and put it into one cohesive project. There were a few things I had to learn as I went, including how to span a CSS file across multiple folders inside of each other and how to change the opacity of CSS elements. </p>
+<br>
+<p>The most challenging parts of this project were remembering things from earlier in the semester, and planning out a cohesive four page website. Things like tables and HTML standards took some reviewing. Because of that, this project was an excellent refresher, as well as an excellent final project for the course. </p>
+<p>My biggest setback was figuring out how to make everything mobile friendly. Setting the table, images, and navigation bar to fit was hard. I also made the mistake of doing the mobile integration early, meaning I had to edit it every time I added a new element to the webpage. It would have been a lot more simple to get the pages up and working, then worry about making it translate to mobile.</p>
+<br>
+<p>Testing on browsers and mobile was pretty easy for me. I always test all of my projects on two browsers naturally, so the only thing I had to go out of my way to do was testing it on mobile. This was a big tricky to figure out how to do, but once I found how to open a local server, It was very straightforward to continue testing as I went. </p>
+<p>Overall, this project was informative, challenging, and a nearly perfect wrap to this semester</p>
+<br>
+<p>Bonus challenge: coding with a cat on your arms.</p>
+
+</main>
+</body>
+</html>

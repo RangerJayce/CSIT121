@@ -1,0 +1,247 @@
+.current {
+    color: red;
+}
+
+.navLinks a:active {
+    color: darkred;
+}
+
+.navLinks a.current {
+    color: red;
+}
+
+.navLinks a.current:active {
+    color: darkblue;
+}
+
+.navLinks a:focus-visible,
+#button:focus-visible,
+.closebtn:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 3px;
+}
+
+.overlay {
+    height: 0;
+    width: 100%;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: black;
+    overflow: hidden;
+    transition: .5s;
+    visibility: hidden;
+}
+
+.overlay.open {
+    height: 10%;
+    visibility: visible;
+}
+
+.overlay a {
+    display: inline-block;
+    color: blue;
+    text-align: center;
+    padding: 15px;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.closebtn {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 20px;
+}
+
+.navLinks {
+    text-align: center;
+    padding-top: 10px;
+    padding-left: 50px;
+}
+
+
+
+#button {
+    display: block;
+    width: 100%;
+    background-color: black;
+    text-align: center;
+    color:blue;
+    font-weight:bold;
+    font-size:larger;
+    padding: 15px 0;
+    cursor: pointer;
+}
+
+#button:active {
+    background-color: darkred;
+}
+
+
+
+body{
+
+    background-color: lightblue;
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+}
+
+main {
+    background-color: rgba(173, 216, 230, 0.88);  
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid black;
+}
+
+.divider {
+    display: block;
+    height: 8px;
+    width: 100%;
+    background-color: red;
+    border: 2px solid black;
+    box-sizing: border-box;
+    margin: 30px 0;
+}
+
+/*Portfolio Skills Table*/
+
+table {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: white;
+    border: 3px solid black;
+}
+
+th {
+    background-color: rgb(197, 6, 6);
+    color: black;
+    font-weight:bold;
+    padding: 15px;
+    border: 2px solid black;
+    text-align: left;
+}
+
+td {
+    padding: 15px;
+    border: 2px solid black;
+    color: black;
+    vertical-align: top;
+}
+
+tbody tr:nth-child(even) {
+    background-color: lightblue;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: white;
+}
+
+
+.labLayout {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-around;
+    gap: 30px;
+    margin: 20px;
+}
+
+.labLinks {
+    flex: 1;
+}
+
+.labImage {
+    width: 45%;
+    max-width: 400px;
+    height: auto;
+    border: 3px solid black;
+    border-radius: 8px;
+    margin-top: 0;
+}
+
+/*Mobile work good code*/
+
+* {
+    box-sizing: border-box;
+}
+
+
+@media screen and (max-width: 600px) {
+    .overlay a {
+        font-size: 14px;
+        padding: 10px 5px;
+    }
+
+    .navLinks {
+        padding-left: 40px;
+    }
+        table {
+        width: 100%;
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+
+        .labLayout {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .labImage {
+        width: 90%;
+    }
+}
+
+/*Lab 08 menu*/
+
+
+.labOverlay {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    background-color: navy;
+    overflow-x: hidden;
+    transition: 0.5s;
+}
+
+.labOverlayContent {
+    position: relative;
+    top: 25%;
+    width: 100%;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.labOverlay a {
+    padding: 8px;
+    text-decoration: none;
+    font-size: 36px;
+    color: red;
+    display: block;
+    transition: 0.3s;
+}
+
+.labOverlay .labCloseBtn {
+    position: absolute;
+    top: 20px;
+    right: 45px;
+    font-size: 60px;
+}
+
+#labMenuButton {
+    color: red;
+    font-weight: bold;
+    font-size: x-large;
+    cursor: pointer;
+}

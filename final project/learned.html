@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Project: What I've Learned</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header>
+  <div id="myNav" class="overlay">
+<button class="closebtn" onclick="closeNav()">X</button>
+<div class="navLinks">
+<a href="home.html">Home</a>
+        <a href="labs.html">Labs</a>
+        <a class="current" href="learned.html">What I learned</a>
+        <a href="reflection.html">Reflection</a>
+    </div>
+
+</div>
+
+<button id="button" onclick="openNav()" aria-controls="myNav" aria-expanded="false">Menu</button>
+
+
+<script>
+
+function openNav() {
+document.getElementById("myNav").style.height = "10%";
+  document.getElementById("myNav").classList.add("open");
+  document.getElementById("button").setAttribute("aria-expanded", "true");
+}
+
+function closeNav() {
+  document.getElementById("myNav").style.height = "0";
+  document.getElementById("myNav").classList.remove("open");
+  document.getElementById("button").setAttribute("aria-expanded", "false");
+}
+
+</script>
+</header>
+
+<main>
+
+<h1>What I Learned This Semester</h1>
+<table>
+  <thead>
+
+    <tr>
+        <th>Skill</th>
+        <th>What is it?</th>
+        <th>How is it used in this portfolio?</th>
+    </tr>
+
+  </thead>
+
+<tbody>
+
+  <tr>
+    <td>HTML</td>
+    <td>HTML, short for HyperText Markup Language, is a coding language used to create webpages</td>
+    <td>HTML is the main markup language in this portfolio. It is used on every page for text and links. It even made this table.</td>
+  </tr>
+
+  <tr>
+    <td>CSS</td>
+    <td>CSS, short for Cascading Style Sheets, is a coding language often used with other languages such as HTML or JS to style code both for pleasing visuals and useful accessibility functions</td>
+    <td>In this project, I used one CSS file for every webpage. This gives a universal, cohesive design to the webpage.</td>
+  </tr>
+
+  <tr>
+    <td>JavaScript</td>
+    <td>JavaScript is a coding language that can be implemented either on its own or with other languages that adds interactive elements to your code.</td>
+    <td>JavaScript is used mostly for my navigation system. It is implemented in my dropdown menu.</td>
+  </tr>
+
+  <tr>
+    <td>Accessibility</td>
+    <td>In web design, accessibility is how easy the website is to use. This includes concepts like CRAP (contrast, repetition, alignment, and proximity), effectiveness, and efficiency. Accessibility also includes things like keyboard navigation, alternative text, and semantic HTML.</td>
+    <td>In this website, I used color contrast which makes things easy to read, keep a consistent layout through all pages, and have a cohesive theme to most of my pages. I also use alt text for images, and my HTML uses the appropriate semantic tags.</td>
+  </tr>
+
+  <tr>
+    <td>Responsive Design</td>
+    <td>Responsive Design is using a mix of HTML and CSS to make sure websites work properly on all kinds of devices, web browsers, and screen sizes.</td>
+    <td>For responsive design I use a mix of HTML and CSS to ensure that this website works on mobile and three browsers (edge, chrome, and safari). I also hosted a local server in order to make sure everything looks and behaves correctly on mobile.</td>
+  </tr>
+
+</tbody>
+</table>
+
+<h2>Recourses</h2>
+<p>In coding, debugging and file validation is extrmely important. Throughout the semester I used <a href = "https://validator.w3.org/#validate_by_upload">w3c</a> to validate my files.</p>
+<br>
+<p>While learning to code, whenever I came across a problem I could not solve, I would use <a href = "https://www.w3schools.com/html/default.asp">w3schools</a> to help me learn different coding techniqyues.</p>
+</main>
+
+</body>
+</html>
